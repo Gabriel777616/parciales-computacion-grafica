@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto - Salud Vida Hospital">
+    <title>Contacto | Salud Vida</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="contenedor header-contenido">
+            <a class="brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                    class="bi bi-hospital" viewBox="0 0 16 16">
+                    <path
+                        d="M8.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM13.25 9a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zm-11-4a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5A.25.25 0 0 0 3 9.75v-.5A.25.25 0 0 0 2.75 9zm0 2a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25z" />
+                    <path
+                        d="M5 1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 1 1v4h3a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V3a1 1 0 0 1 1-1zm2 14h2v-3H7zm3 0h1V3H5v12h1v-3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1zm0-14H6v1h4zm2 7v7h3V8zm-8 7V8H1v7z" />
+                </svg>
+                <span class="brand-name">Salud<span>Vida</span> Hospital</span>
+            </a>
+            <nav class="nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#noticias">Noticias</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Sección Hero con imagen incorporada -->
+        <section class="hero">
+            <div class="contenedor hero-grid">
+                <div class="hero-texto">
+                    <h1>Contáctanos</h1>
+                    <p class="hero-description">
+                        Estamos aquí para ayudarte. Completa el formulario con tus datos y nos pondremos en contacto contigo lo antes posible.
+                    </p>
+                </div>
+                <div class="hero-visual">
+                    <img src="img/img5.jpg" alt="Médico en computador">
+                </div>
+            </div>
+        </section>
+
+        <section class="page-hero">
+            <div class="contenedor">
+                <h1>Formulario de contacto</h1>
+                <p>Diligencia tus datos y cuéntanos cómo podemos ayudarte.</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="contenedor">
+                <form class="contact-form" action="#" method="post">
+
+                    <div class="bloque-formulario">
+
+                        <h2>Datos personales</h2>
+
+                        <div class="campo-formulario">
+                            <label for="nombre">
+                                Nombre completo
+                                <span class="marca-obligatorio" aria-hidden="true">*</span>
+                            </label>
+                            <input type="text" id="nombre" name="nombre" autocomplete="given-name"
+                                placeholder="Tu nombre completo" required>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="tipo-documento">
+                                Tipo de documento
+                                <span class="marca-obligatorio" aria-hidden="true">*</span>
+                            </label>
+                            <select id="tipo-documento" name="tipo_documento" required>
+                                <option value="">Seleccione una opción</option>
+                                <option value="cedula-ciudadania">Cédula de ciudadanía</option>
+                                <option value="cedula-extranjera">Cédula extranjera</option>
+                            </select>
+                        </div>
+
+                        <div class="cuadricula-formulario">
+
+                            <div class="campo-formulario">
+                                <label for="numero-documento">
+                                    Número de documento
+                                    <span class="marca-obligatorio" aria-hidden="true">*</span>
+                                </label>
+                                <input type="text" id="numero-documento" name="numero_documento"
+                                    placeholder="Número de documento" required>
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="fecha">
+                                    Fecha de nacimiento
+                                </label>
+                                <input type="date" id="fecha" name="fecha">
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="email">
+                                    Correo electrónico
+                                    <span class="marca-obligatorio" aria-hidden="true">*</span>
+                                </label>
+                                <input type="email" id="email" name="email" autocomplete="email"
+                                    placeholder="tucorreo@ejemplo.com" required>
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="telefono">
+                                    Teléfono
+                                    <span class="marca-obligatorio" aria-hidden="true">*</span>
+                                </label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="Número de teléfono" required>
+                            </div>
+
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="ciudad">
+                                Ciudad
+                                <span class="marca-obligatorio" aria-hidden="true">*</span>
+                            </label>
+                            <select id="ciudad" name="ciudad" required>
+                                <option value="">Selecciona una ciudad</option>
+                                <option value="pasto">Pasto</option>
+                                <option value="cali">Cali</option>
+                                <option value="bogota">Bogotá</option>
+                                <option value="medellin">Medellín</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="servicio-interes">
+                                Servicio de interés
+                                <span class="marca-obligatorio" aria-hidden="true">*</span>
+                            </label>
+                            <select id="servicio-interes" name="servicio_interes" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="consulta-externa">Consulta Externa</option>
+                                <option value="urgencias">Urgencias</option>
+                                <option value="hospitalizacion">Hospitalización</option>
+                                <option value="programas-salud">Programas de salud</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <fieldset>
+                                <legend>
+                                    Motivo del contacto
+                                    <span class="marca-obligatorio" aria-hidden="true">*</span>
+                                </legend>
+                                <label>
+                                    <input type="radio" name="motivo" value="informacion" checked>
+                                    Solicitar información
+                                </label>
+                                <label>
+                                    <input type="radio" name="motivo" value="sugerencia">
+                                    Comentario o sugerencia
+                                </label>
+                                <label>
+                                    <input type="radio" name="motivo" value="cita">
+                                    Agendar una cita
+                                </label>
+                                <label>
+                                    <input type="radio" name="motivo" value="otro">
+                                    Otro
+                                </label>
+                            </fieldset>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="mensaje">
+                                Mensaje
+                                <span class="marca-obligatorio" aria-hidden="true">*</span>
+                            </label>
+                            <textarea id="mensaje" name="mensaje" rows="5" maxlength="1200"
+                                placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label class="etiqueta-checkbox">
+                                <input type="checkbox" name="terminos" required>
+                                Acepto el tratamiento de la información suministrada.
+                            </label>
+                        </div>
+                        
+                        <div class="acciones-formulario">
+                            <button type="submit" class="btn-limpiar">
+                                Enviar mensaje →
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="footer">
+        <div class="contenedor footer-grid">
+            <section>
+                <h3>SaludVida<br>HOSPITAL</h3>
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                    class="bi bi-hospital" viewBox="0 0 16 16">
+                    <path
+                        d="M8.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM13.25 9a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zm-11-4a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5A.25.25 0 0 0 3 9.75v-.5A.25.25 0 0 0 2.75 9zm0 2a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25z" />
+                    <path
+                        d="M5 1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 1 1v4h3a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V3a1 1 0 0 1 1-1zm2 14h2v-3H7zm3 0h1V3H5v12h1v-3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1zm0-14H6v1h4zm2 7v7h3V8zm-8 7V8H1v7z" />
+                </svg>
+                <p>Trabajamos cada día por una mejor calidad de vida promoviendo la salud y el bienestar de nuestra comunidad</p>
+            </section>
+            <section>
+                <h3>Síguenos</h3>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </section>
+            <section>
+                <h3>Contacto</h3>
+                <p>saludvida@mail.com</p>
+            </section>
+        </div>
+    </footer>
+
+</body>
+
+</html>
