@@ -1,7 +1,7 @@
-from fastapi import FastAPI
+﻿from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
-from app.database import check_connection
+from app.database import get_connection
+from app.routers.auth import router as auth_router
 
 app = FastAPI(
     title="API Hospital - Examen 2"
@@ -14,7 +14,13 @@ app.add_middleware(
     ],
     allow_credentials=True,
     allow_methods=["*"],
-    allow_headers=["*"]
+    allow_headers=["*"],
+)
+
+app.include_router(
+    auth_router,
+    prefix="/auth",
+    tags=["auth"]
 )
 
 
@@ -28,6 +34,11 @@ def root():
 
 @app.get("/health/db")
 def health_db():
-    return {
-        "database": "ok" if check_connection() else "error"
-    }
+    connection = get_connection()
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT 1 AS ok")
+            cursor.fetchone()
+        return {"database": "ok"}
+    finally:
+        connection.close()
