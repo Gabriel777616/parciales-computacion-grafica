@@ -1,0 +1,47 @@
+<div class="login-container">
+
+  <div class="login-card">
+
+    <h2>Hospital - Inicio de Sesion</h2>
+
+    <div class="campo">
+      <label>Identificacion</label>
+      <input
+        type="text"
+        [(ngModel)]="identificacion">
+    </div>
+
+    <div class="campo">
+      <label>Contrasena</label>
+      <input
+        type="password"
+        [(ngModel)]="contrasena">
+    </div>
+
+    <button
+      (click)="iniciarSesion()"
+      [disabled]="cargando">
+
+      {{ cargando ? 'Validando...' : 'Ingresar' }}
+
+    </button>
+
+    <div
+      *ngIf="error"
+      class="error">
+
+      {{ error }}
+
+    </div>
+
+    <div
+      *ngIf="usuario"
+      class="ok">
+
+      Bienvenido {{ usuario.nombre }} {{ usuario.apellido }}
+
+    </div>
+
+  </div>
+
+</div>
