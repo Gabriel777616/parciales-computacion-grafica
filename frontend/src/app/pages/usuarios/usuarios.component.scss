@@ -1,0 +1,39 @@
+.contenedor {
+  padding: 20px;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input,
+select,
+button {
+  padding: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table,
+th,
+td {
+  border: 1px solid #cccccc;
+}
+
+th,
+td {
+  padding: 10px;
+}
+
+.ok {
+  color: green;
+}
+
+.error {
+  color: red;
+}

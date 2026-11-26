@@ -1,10 +1,10 @@
 import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { Router } from '@angular/router';
 
 import { AuthService } from '../../services/auth.service';
-import { LoginRequest } from '../../models/auth.model';
-import { UsuarioAuthResponse } from '../../models/auth.model';
+import { LoginRequest, UsuarioAuthResponse } from '../../models/auth.model';
 
 @Component({
   selector: 'app-login',
@@ -19,6 +19,7 @@ import { UsuarioAuthResponse } from '../../models/auth.model';
 export class LoginComponent {
 
   private readonly authService = inject(AuthService);
+  private readonly router = inject(Router);
 
   identificacion = '';
   contrasena = '';
@@ -42,10 +43,9 @@ export class LoginComponent {
       next: (response) => {
         this.usuario = response;
         this.cargando = false;
+        this.router.navigate(['/usuarios']);
       },
-
       error: (error) => {
-
         this.cargando = false;
 
         const mensaje =

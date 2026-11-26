@@ -1,0 +1,88 @@
+<div class="contenedor">
+
+  <h2>Gestion de Usuarios</h2>
+
+  <button (click)="volverLogin()">
+    Cerrar sesion
+  </button>
+
+  <p class="ok" *ngIf="mensaje">
+    {{ mensaje }}
+  </p>
+
+  <p class="error" *ngIf="error">
+    {{ error }}
+  </p>
+
+  <form>
+
+    <input type="text" placeholder="Identificacion" [(ngModel)]="formulario.identificacion" name="identificacion">
+
+    <input type="text" placeholder="Nombre" [(ngModel)]="formulario.nombre" name="nombre">
+
+    <input type="text" placeholder="Apellido" [(ngModel)]="formulario.apellido" name="apellido">
+
+    <input type="email" placeholder="Email" [(ngModel)]="formulario.email" name="email">
+
+    <select [(ngModel)]="formulario.cargo" name="cargo">
+      <option value="Doctor">Doctor</option>
+      <option value="Especialista">Especialista</option>
+      <option value="Administrativo">Administrativo</option>
+    </select>
+
+    <input type="text" placeholder="Telefono" [(ngModel)]="formulario.telefono" name="telefono">
+
+    <input type="text" placeholder="Usuario" [(ngModel)]="formulario.nombre_usuario" name="nombre_usuario">
+
+    <input *ngIf="!editando" type="password" placeholder="Contrasena" [(ngModel)]="formulario.contrasena" name="contrasena">
+
+    <button type="button" (click)="guardar()">
+      {{ editando ? 'Actualizar' : 'Crear' }}
+    </button>
+
+    <button *ngIf="editando" type="button" (click)="cancelarEdicion()">
+      Cancelar
+    </button>
+
+  </form>
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Identificacion</th>
+        <th>Nombre</th>
+        <th>Cargo</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let usuario of usuarios">
+
+        <td>{{ usuario.id_usuario }}</td>
+        <td>{{ usuario.identificacion }}</td>
+        <td>{{ usuario.nombre }} {{ usuario.apellido }}</td>
+        <td>{{ usuario.cargo }}</td>
+        <td>{{ usuario.estado }}</td>
+
+        <td>
+          <button type="button" (click)="editar(usuario)">
+            Editar
+          </button>
+
+          <button type="button" (click)="cambiarEstado(usuario)">
+            {{ usuario.estado === 'Activado' ? 'Desactivar' : 'Activar' }}
+          </button>
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>
