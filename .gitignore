@@ -1,0 +1,26 @@
+﻿# Angular
+node_modules/
+dist/
+.angular/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Logs
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# JetBrains
+.idea/
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
